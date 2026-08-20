@@ -5,8 +5,8 @@ class Program
     static void Main(string[] args)
     {
         SayHello();
-        // greetWhite(); - пока не вызываем
-        // greetBlack(); - пока не вызываем
+        greetWhite();  // теперь вызываем
+        greetBlack();  // теперь вызываем
     }
 
     static void SayHello()
@@ -19,7 +19,6 @@ class Program
         Console.WriteLine("hello white");
     }
 
-    // Новая функция для Black
     static void greetBlack()
     {
         Console.WriteLine("hello black");
