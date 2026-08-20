@@ -6,16 +6,22 @@ class Program
     {
         SayHello();
         // greetWhite(); - пока не вызываем
+        // greetBlack(); - пока не вызываем
     }
 
     static void SayHello()
     {
-        Console.WriteLine("hello everyone");  // было "hello"
+        Console.WriteLine("hello everyone");
     }
 
-    // Новая функция для White
     static void greetWhite()
     {
         Console.WriteLine("hello white");
+    }
+
+    // Новая функция для Black
+    static void greetBlack()
+    {
+        Console.WriteLine("hello black");
     }
 }
